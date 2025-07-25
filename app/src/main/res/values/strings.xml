@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">RandomQuotesGenerator</string>
+    <string name="generate_quote_button_text">Generasi Kutipan Baru</string>
+</resources>
